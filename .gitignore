@@ -1,0 +1,13 @@
+census_data_api_key.txt
+*_api_key.txt
+.env
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.zip
+*.pyc
+data/raw/
+*.shp
+*.dbf
+*.shx
+*.prj
